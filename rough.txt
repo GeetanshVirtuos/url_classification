@@ -1,0 +1,15 @@
+Context:
+OK, so, I am working on a project for URL classification. Basically, we will be tracking whether the URL and employee visits is productive or not? So classify every URL into one of the following categories: 
+Productive, neutral, distractive. Now it's not that simple because youtube is productive for someone from marketing team but destructive for someone from lets say accounts team. 
+right now, the labels are:
+-1 (destructive)  
+0 (neutral)
+1 (Productive) 
+
+I want to add following more columns in this dataset:
+(i) URL : this is the actual url like (https://grammarly.com)
+
+Also, right now rating for productive is just 1, change that (depending on other columns in that row) to:
+1, 2, 3 : Productive, Very Productive, Highly Productive
+
+rest -1, and 0 remains the same

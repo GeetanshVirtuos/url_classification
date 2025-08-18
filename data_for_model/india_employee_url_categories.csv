@@ -1,0 +1,370 @@
+URL,Label,Category,Rating
+https://workspace.google.com,Workspace,Productivity Tools,3
+https://www.office.com,Office,Productivity Tools,3
+https://www.microsoft365.com,Microsoft365,Productivity Tools,3
+https://calendar.google.com,Calendar,Productivity Tools,3
+https://drive.google.com,Drive,Productivity Tools,3
+https://docs.google.com,Docs,Productivity Tools,3
+https://sheets.google.com,Sheets,Productivity Tools,3
+https://slides.google.com,Slides,Productivity Tools,3
+https://keep.google.com,Keep,Productivity Tools,3
+https://mail.google.com,Mail,Productivity Tools,3
+https://outlook.office.com,Outlook,Productivity Tools,3
+https://outlook.live.com,Outlook,Productivity Tools,3
+https://onedrive.live.com,Onedrive,Productivity Tools,3
+https://www.dropbox.com,Dropbox,Productivity Tools,3
+https://www.box.com,Box,Productivity Tools,3
+https://www.evernote.com,Evernote,Productivity Tools,3
+https://notion.so,Notion,Productivity Tools,3
+https://www.notion.so,Notion,Productivity Tools,3
+https://airtable.com,Airtable,Productivity Tools,3
+https://www.clickup.com,Clickup,Productivity Tools,3
+https://trello.com,Trello,Productivity Tools,3
+https://www.monday.com,Monday,Productivity Tools,3
+https://asana.com,Asana,Productivity Tools,3
+https://todo.microsoft.com,Todo,Productivity Tools,3
+https://calendly.com,Calendly,Productivity Tools,3
+https://clockify.me,Clockify,Productivity Tools,3
+https://www.toggl.com,Toggl,Productivity Tools,3
+https://miro.com,Miro,Productivity Tools,3
+https://www.mural.co,Mural,Productivity Tools,3
+https://www.figma.com,Figma,Productivity Tools,3
+https://www.canva.com,Canva,Productivity Tools,3
+https://www.zoho.com,Zoho,Productivity Tools,3
+https://mail.zoho.com,Mail,Productivity Tools,3
+https://workdrive.zoho.com,Workdrive,Productivity Tools,3
+https://docs.zoho.com,Docs,Productivity Tools,3
+https://www.wrike.com,Wrike,Productivity Tools,3
+https://www.smartsheet.com,Smartsheet,Productivity Tools,3
+https://www.simplenote.com,Simplenote,Productivity Tools,3
+https://quillbot.com,Quillbot,Productivity Tools,3
+https://grammarly.com,Grammarly,Productivity Tools,3
+https://www.lastpass.com,Lastpass,Productivity Tools,3
+https://1password.com,1password,Productivity Tools,3
+https://bitwarden.com,Bitwarden,Productivity Tools,3
+https://www.notion.so/product/calendar,Notion,Productivity Tools,3
+https://www.notion.so/product/notion-ai,Notion,Productivity Tools,3
+https://www.todoist.com,Todoist,Productivity Tools,3
+https://www.any.do,Any,Productivity Tools,3
+https://www.zoho.com/analytics,Zoho,Productivity Tools,3
+https://workspace.microsoft.com,Workspace,Productivity Tools,3
+https://www.salesforce.com,Salesforce,Enterprise Applications,3
+https://login.salesforce.com,Login,Enterprise Applications,3
+https://trailhead.salesforce.com,Trailhead,Enterprise Applications,3
+https://www.servicenow.com,Servicenow,Enterprise Applications,3
+https://developer.servicenow.com,Developer,Enterprise Applications,3
+https://www.sap.com,Sap,Enterprise Applications,3
+https://me.sap.com,Me,Enterprise Applications,3
+https://www.oracle.com,Oracle,Enterprise Applications,3
+https://cloud.oracle.com,Cloud,Enterprise Applications,3
+https://www.workday.com,Workday,Enterprise Applications,3
+https://www.netsuite.com,Netsuite,Enterprise Applications,3
+https://www.hubspot.com,Hubspot,Enterprise Applications,3
+https://app.hubspot.com,App,Enterprise Applications,3
+https://www.zendesk.com,Zendesk,Enterprise Applications,3
+https://support.zendesk.com,Support,Enterprise Applications,3
+https://www.freshworks.com,Freshworks,Enterprise Applications,3
+https://www.freshdesk.com,Freshdesk,Enterprise Applications,3
+https://www.freshservice.com,Freshservice,Enterprise Applications,3
+https://www.creatio.com,Creatio,Enterprise Applications,3
+https://www.agiloft.com,Agiloft,Enterprise Applications,3
+https://www.docusign.com,Docusign,Enterprise Applications,3
+https://account.docusign.com,Account,Enterprise Applications,3
+https://www.adobe.com/acrobat/sign,Adobe,Enterprise Applications,3
+https://www.atlassian.com,Atlassian,Enterprise Applications,3
+https://jira.atlassian.com,Jira,Enterprise Applications,3
+https://confluence.atlassian.com,Confluence,Enterprise Applications,3
+https://bitbucket.org,Bitbucket,Enterprise Applications,3
+https://www.okta.com,Okta,Enterprise Applications,3
+https://login.okta.com,Login,Enterprise Applications,3
+https://www.snowflake.com,Snowflake,Enterprise Applications,3
+https://app.snowflake.com,App,Enterprise Applications,3
+https://www.databricks.com,Databricks,Enterprise Applications,3
+https://accounts.cloud.databricks.com,Accounts,Enterprise Applications,3
+https://www.tableau.com,Tableau,Enterprise Applications,3
+https://tableau.cloud,Tableau,Enterprise Applications,3
+https://powerbi.microsoft.com,Powerbi,Enterprise Applications,3
+https://app.powerbi.com,App,Enterprise Applications,3
+https://www.qualtrics.com,Qualtrics,Enterprise Applications,3
+https://www.gitguardian.com,Gitguardian,Enterprise Applications,3
+https://www.zoho.com/crm,Zoho,Enterprise Applications,3
+https://www.zoho.com/desk,Zoho,Enterprise Applications,3
+https://www.zoho.com/creator,Zoho,Enterprise Applications,3
+https://www.servicenow.com/now,Servicenow,Enterprise Applications,3
+https://www.confluent.io,Confluent,Enterprise Applications,3
+https://www.elastic.co,Elastic,Enterprise Applications,3
+https://www.mongodb.com,Mongodb,Enterprise Applications,3
+https://cloud.mongodb.com,Cloud,Enterprise Applications,3
+https://www.coursera.org,Coursera,Learning & Upskilling,2
+https://www.udemy.com,Udemy,Learning & Upskilling,2
+https://www.edx.org,Edx,Learning & Upskilling,2
+https://www.khanacademy.org,Khanacademy,Learning & Upskilling,2
+https://www.pluralsight.com,Pluralsight,Learning & Upskilling,2
+https://www.udacity.com,Udacity,Learning & Upskilling,2
+https://nptel.ac.in,Nptel,Learning & Upskilling,2
+https://swayam.gov.in,Swayam,Learning & Upskilling,2
+https://www.scaler.com,Scaler,Learning & Upskilling,2
+https://www.geeksforgeeks.org,Geeksforgeeks,Learning & Upskilling,2
+https://www.interviewbit.com,Interviewbit,Learning & Upskilling,2
+https://www.educative.io,Educative,Learning & Upskilling,2
+https://leetcode.com,Leetcode,Learning & Upskilling,2
+https://www.hackerrank.com,Hackerrank,Learning & Upskilling,2
+https://www.codechef.com,Codechef,Learning & Upskilling,2
+https://codeforces.com,Codeforces,Learning & Upskilling,2
+https://practice.geeksforgeeks.org,Practice,Learning & Upskilling,2
+https://www.freecodecamp.org,Freecodecamp,Learning & Upskilling,2
+https://w3schools.com,W3schools,Learning & Upskilling,2
+https://developer.mozilla.org,Developer,Learning & Upskilling,2
+https://javatpoint.com,Javatpoint,Learning & Upskilling,2
+https://www.tutorialspoint.com,Tutorialspoint,Learning & Upskilling,2
+https://www.guru99.com,Guru99,Learning & Upskilling,2
+https://www.hackerearth.com,Hackerearth,Learning & Upskilling,2
+https://www.datacamp.com,Datacamp,Learning & Upskilling,2
+https://kaggle.com,Kaggle,Learning & Upskilling,2
+https://www.fast.ai,Fast,Learning & Upskilling,2
+https://towardsdatascience.com,Towardsdatascience,Learning & Upskilling,2
+https://openai.com/learn,Openai,Learning & Upskilling,2
+https://go.dev,Go,Learning & Upskilling,2
+https://docs.python.org,Docs,Learning & Upskilling,2
+https://pytorch.org,Pytorch,Learning & Upskilling,2
+https://tensorflow.org,Tensorflow,Learning & Upskilling,2
+https://scikit-learn.org,Scikit-learn,Learning & Upskilling,2
+https://huggingface.co/learn,Huggingface,Learning & Upskilling,2
+https://colab.research.google.com,Colab,Learning & Upskilling,2
+https://github.com,Github,Developer Resources,2
+https://gitlab.com,Gitlab,Developer Resources,2
+https://bitbucket.org,Bitbucket,Developer Resources,2
+https://stackoverflow.com,Stackoverflow,Developer Resources,2
+https://serverfault.com,Serverfault,Developer Resources,2
+https://superuser.com,Superuser,Developer Resources,2
+https://kubernetes.io,Kubernetes,Developer Resources,2
+https://docs.docker.com,Docs,Developer Resources,2
+https://hub.docker.com,Hub,Developer Resources,2
+https://docs.aws.amazon.com,Docs,Developer Resources,2
+https://console.aws.amazon.com,Console,Developer Resources,2
+https://portal.azure.com,Portal,Developer Resources,2
+https://learn.microsoft.com,Learn,Developer Resources,2
+https://cloud.google.com,Cloud,Developer Resources,2
+https://console.cloud.google.com,Console,Developer Resources,2
+https://registry.terraform.io,Registry,Developer Resources,2
+https://developer.hashicorp.com/terraform,Developer,Developer Resources,2
+https://grafana.com,Grafana,Developer Resources,2
+https://prometheus.io,Prometheus,Developer Resources,2
+https://sentry.io,Sentry,Developer Resources,2
+https://circleci.com,Circleci,Developer Resources,2
+https://app.circleci.com,App,Developer Resources,2
+https://www.jenkins.io,Jenkins,Developer Resources,2
+https://about.gitlab.com,About,Developer Resources,2
+https://pipelines.actions.github.com,Pipelines,Developer Resources,2
+https://developer.android.com,Developer,Developer Resources,2
+https://developer.apple.com,Developer,Developer Resources,2
+https://firebase.google.com,Firebase,Developer Resources,2
+https://cloudflare.com,Cloudflare,Developer Resources,2
+https://developers.cloudflare.com,Developers,Developer Resources,2
+https://vercel.com,Vercel,Developer Resources,2
+https://render.com,Render,Developer Resources,2
+https://supabase.com,Supabase,Developer Resources,2
+https://hasura.io,Hasura,Developer Resources,2
+https://www.postman.com,Postman,Developer Resources,2
+https://insomnia.rest,Insomnia,Developer Resources,2
+https://swagger.io,Swagger,Developer Resources,2
+https://www.redhat.com,Redhat,Developer Resources,2
+https://access.redhat.com,Access,Developer Resources,2
+https://docs.oracle.com/javase,Docs,Developer Resources,2
+https://www.linkedin.com,Linkedin,Professional Networking,1
+https://www.linkedin.com/learning,Linkedin,Professional Networking,1
+https://www.slideshare.net,Slideshare,Professional Networking,1
+https://www.xing.com,Xing,Professional Networking,1
+https://www.meetup.com,Meetup,Professional Networking,1
+https://angel.co,Angel,Professional Networking,1
+https://wellfound.com,Wellfound,Professional Networking,1
+https://www.kaggle.com,Kaggle,Professional Networking,1
+https://www.behance.net,Behance,Professional Networking,1
+https://dribbble.com,Dribbble,Professional Networking,1
+https://www.researchgate.net,Researchgate,Professional Networking,1
+https://www.academia.edu,Academia,Professional Networking,1
+https://www.producthunt.com,Producthunt,Professional Networking,1
+https://hashnode.com,Hashnode,Professional Networking,1
+https://dev.to,Dev,Professional Networking,1
+https://community.atlassian.com,Community,Professional Networking,1
+https://stackoverflow.com/users,Stackoverflow,Professional Networking,1
+https://discuss.python.org,Discuss,Professional Networking,1
+https://stackoverflowteams.com,Stackoverflowteams,Professional Networking,1
+https://www.quora.com/spaces,Quora,Professional Networking,1
+https://www.livelaw.in,Livelaw,Legal & Advisory,1
+https://www.barandbench.com,Barandbench,Legal & Advisory,1
+https://www.legallyindia.com,Legallyindia,Legal & Advisory,1
+https://indiankanoon.org,Indiankanoon,Legal & Advisory,1
+https://main.sci.gov.in,Main,Legal & Advisory,1
+https://districts.ecourts.gov.in,Districts,Legal & Advisory,1
+https://pravasi-legalcell.org,Pravasi-legalcell,Legal & Advisory,1
+https://www.consumercomplaints.in,Consumercomplaints,Legal & Advisory,1
+https://www.mca.gov.in,Mca,Legal & Advisory,1
+https://incometaxindia.gov.in,Incometaxindia,Legal & Advisory,1
+https://rti.gov.in,Rti,Legal & Advisory,1
+https://www.onlineservices.nsdl.com,Onlineservices,Legal & Advisory,1
+https://cbic-gst.gov.in,Cbic-gst,Legal & Advisory,1
+https://www.sebi.gov.in,Sebi,Legal & Advisory,1
+https://rbi.org.in,Rbi,Legal & Advisory,1
+https://www.esic.gov.in,Esic,Legal & Advisory,1
+https://www.epfindia.gov.in,Epfindia,Legal & Advisory,1
+https://www.tin-nsdl.com,Tin-nsdl,Legal & Advisory,1
+https://www.legalserviceindia.com,Legalserviceindia,Legal & Advisory,1
+https://www.supremecourtofindia.nic.in,Supremecourtofindia,Legal & Advisory,1
+https://timesofindia.indiatimes.com,Timesofindia,News & Media,0
+https://www.thehindu.com,Thehindu,News & Media,0
+https://indianexpress.com,Indianexpress,News & Media,0
+https://www.hindustantimes.com,Hindustantimes,News & Media,0
+https://www.livemint.com,Livemint,News & Media,0
+https://economictimes.indiatimes.com,Economictimes,News & Media,0
+https://www.business-standard.com,Business-standard,News & Media,0
+https://www.moneycontrol.com,Moneycontrol,News & Media,0
+https://www.bloomberg.com/asia,Bloomberg,News & Media,0
+https://www.reuters.com/world/india,Reuters,News & Media,0
+https://www.theprint.in,Theprint,News & Media,0
+https://scroll.in,Scroll,News & Media,0
+https://thewire.in,Thewire,News & Media,0
+https://www.deccanherald.com,Deccanherald,News & Media,0
+https://www.firstpost.com,Firstpost,News & Media,0
+https://www.news18.com,News18,News & Media,0
+https://www.outlookindia.com,Outlookindia,News & Media,0
+https://www.ndtv.com,Ndtv,News & Media,0
+https://www.aninews.in,Aninews,News & Media,0
+https://www.freepressjournal.in,Freepressjournal,News & Media,0
+https://www.financialexpress.com,Financialexpress,News & Media,0
+https://www.tribuneindia.com,Tribuneindia,News & Media,0
+https://www.telegraphindia.com,Telegraphindia,News & Media,0
+https://www.cnbctv18.com,Cnbctv18,News & Media,0
+https://www.deccanchronicle.com,Deccanchronicle,News & Media,0
+https://www.newslaundry.com,Newslaundry,News & Media,0
+https://www.opindia.com,Opindia,News & Media,0
+https://www.thequint.com,Thequint,News & Media,0
+https://www.bbc.com/news/world/asia/india,Bbc,News & Media,0
+https://www.dnaindia.com,Dnaindia,News & Media,0
+https://www.rediff.com/news,Rediff,News & Media,0
+https://www.facebook.com,Facebook,Social & Communication,0
+https://www.instagram.com,Instagram,Social & Communication,0
+https://x.com,X,Social & Communication,0
+https://twitter.com,Twitter,Social & Communication,0
+https://www.threads.net,Threads,Social & Communication,0
+https://www.snapchat.com,Snapchat,Social & Communication,0
+https://www.pinterest.com,Pinterest,Social & Communication,0
+https://www.quora.com,Quora,Social & Communication,0
+https://www.reddit.com,Reddit,Social & Communication,0
+https://www.whatsapp.com,Whatsapp,Social & Communication,0
+https://web.whatsapp.com,Web,Social & Communication,0
+https://web.telegram.org,Web,Social & Communication,0
+https://signal.org,Signal,Social & Communication,0
+https://discord.com,Discord,Social & Communication,0
+https://slack.com,Slack,Social & Communication,0
+https://teams.microsoft.com,Teams,Social & Communication,0
+https://zoom.us,Zoom,Social & Communication,0
+https://meet.google.com,Meet,Social & Communication,0
+https://webex.com,Webex,Social & Communication,0
+https://skype.com,Skype,Social & Communication,0
+https://hike.in,Hike,Social & Communication,0
+https://www.kooapp.com,Kooapp,Social & Communication,0
+https://clubhouse.com,Clubhouse,Social & Communication,0
+https://line.me,Line,Social & Communication,0
+https://www.youtube.com,Youtube,Entertainment & Streaming,0
+https://www.netflix.com,Netflix,Entertainment & Streaming,0
+https://www.hotstar.com,Hotstar,Entertainment & Streaming,0
+https://www.amazon.in/primevideo,Amazon,Entertainment & Streaming,0
+https://www.sonyliv.com,Sonyliv,Entertainment & Streaming,0
+https://www.zee5.com,Zee5,Entertainment & Streaming,0
+https://www.jiocinema.com,Jiocinema,Entertainment & Streaming,0
+https://www.voot.com,Voot,Entertainment & Streaming,0
+https://www.mxplayer.in,Mxplayer,Entertainment & Streaming,0
+https://www.hungama.com,Hungama,Entertainment & Streaming,0
+https://www.sunnxt.com,Sunnxt,Entertainment & Streaming,0
+https://www.aha.video,Aha,Entertainment & Streaming,0
+https://www.spotify.com,Spotify,Entertainment & Streaming,0
+https://www.jiosaavn.com,Jiosaavn,Entertainment & Streaming,0
+https://gaana.com,Gaana,Entertainment & Streaming,0
+https://wynk.in/music,Wynk,Entertainment & Streaming,0
+https://music.youtube.com,Music,Entertainment & Streaming,0
+https://www.apple.com/in/apple-tv-plus,Apple,Entertainment & Streaming,0
+https://tv.apple.com,Tv,Entertainment & Streaming,0
+https://open.spotify.com,Open,Entertainment & Streaming,0
+https://www.bookmyshow.com,Bookmyshow,Entertainment & Streaming,0
+https://in.bookmyshow.com,In,Entertainment & Streaming,0
+https://www.primevideo.com,Primevideo,Entertainment & Streaming,0
+https://www.erosnow.com,Erosnow,Entertainment & Streaming,0
+https://www.altbalaji.com,Altbalaji,Entertainment & Streaming,0
+https://www.shemaroome.com,Shemaroome,Entertainment & Streaming,0
+https://www.vootselect.com,Vootselect,Entertainment & Streaming,0
+https://www.hotstar.com/in,Hotstar,Entertainment & Streaming,0
+https://www.amazon.in,Amazon,Shopping & E-commerce,0
+https://www.flipkart.com,Flipkart,Shopping & E-commerce,0
+https://www.myntra.com,Myntra,Shopping & E-commerce,0
+https://www.ajio.com,Ajio,Shopping & E-commerce,0
+https://www.tatacliq.com,Tatacliq,Shopping & E-commerce,0
+https://www.snapdeal.com,Snapdeal,Shopping & E-commerce,0
+https://www.nykaa.com,Nykaa,Shopping & E-commerce,0
+https://www.purplle.com,Purplle,Shopping & E-commerce,0
+https://www.shopclues.com,Shopclues,Shopping & E-commerce,0
+https://www.reliancedigital.in,Reliancedigital,Shopping & E-commerce,0
+https://www.croma.com,Croma,Shopping & E-commerce,0
+https://www.bigbasket.com,Bigbasket,Shopping & E-commerce,0
+https://www.blinkit.com,Blinkit,Shopping & E-commerce,0
+https://www.swiggy.com,Swiggy,Shopping & E-commerce,0
+https://www.zomato.com,Zomato,Shopping & E-commerce,0
+https://www.dominos.co.in,Dominos,Shopping & E-commerce,0
+https://www.pizzahut.co.in,Pizzahut,Shopping & E-commerce,0
+https://www.olacabs.com,Olacabs,Shopping & E-commerce,0
+https://www.uber.com/in/en,Uber,Shopping & E-commerce,0
+https://www.irctc.co.in,Irctc,Shopping & E-commerce,0
+https://www.cleartrip.com,Cleartrip,Shopping & E-commerce,0
+https://www.makemytrip.com,Makemytrip,Shopping & E-commerce,0
+https://www.goibibo.com,Goibibo,Shopping & E-commerce,0
+https://paytm.com,Paytm,Shopping & E-commerce,0
+https://www.phonepe.com,Phonepe,Shopping & E-commerce,0
+https://www.freecharge.in,Freecharge,Shopping & E-commerce,0
+https://www.bookmyshow.com,Bookmyshow,Shopping & E-commerce,0
+https://www.bigbasket.com/pc,Bigbasket,Shopping & E-commerce,0
+https://www.1mg.com,1mg,Shopping & E-commerce,0
+https://www.netmeds.com,Netmeds,Shopping & E-commerce,0
+https://www.pharmeasy.in,Pharmeasy,Shopping & E-commerce,0
+https://www.licindia.in/buy-policy,Licindia,Shopping & E-commerce,0
+https://www.naukri.com,Naukri,Job Search & Career Sites,-1
+https://www.indeed.co.in,Indeed,Job Search & Career Sites,-1
+https://www.monsterindia.com,Monsterindia,Job Search & Career Sites,-1
+https://www.timesjobs.com,Timesjobs,Job Search & Career Sites,-1
+https://www.shine.com,Shine,Job Search & Career Sites,-1
+https://www.instahyre.com,Instahyre,Job Search & Career Sites,-1
+https://www.iimjobs.com,Iimjobs,Job Search & Career Sites,-1
+https://www.hirist.com,Hirist,Job Search & Career Sites,-1
+https://www.cutshort.io,Cutshort,Job Search & Career Sites,-1
+https://wellfound.com,Wellfound,Job Search & Career Sites,-1
+https://angel.co/india,Angel,Job Search & Career Sites,-1
+https://www.hirect.in,Hirect,Job Search & Career Sites,-1
+https://www.foundit.in,Foundit,Job Search & Career Sites,-1
+https://in.linkedin.com/jobs,In,Job Search & Career Sites,-1
+https://www.glassdoor.co.in,Glassdoor,Job Search & Career Sites,-1
+https://www.teamlease.com,Teamlease,Job Search & Career Sites,-1
+https://www.freshersworld.com,Freshersworld,Job Search & Career Sites,-1
+https://www.gupy.io,Gupy,Job Search & Career Sites,-1
+https://www.toptal.com,Toptal,Job Search & Career Sites,-1
+https://www.upwork.com,Upwork,Job Search & Career Sites,-1
+https://www.freelancer.in,Freelancer,Job Search & Career Sites,-1
+https://www.guru.com,Guru,Job Search & Career Sites,-1
+https://www.peopleperhour.com,Peopleperhour,Job Search & Career Sites,-1
+https://www.flexjobs.com,Flexjobs,Job Search & Career Sites,-1
+https://angel.co,Angel,Job Search & Career Sites,-1
+https://www.dribbble.com/jobs,Dribbble,Job Search & Career Sites,-1
+https://www.kaggle.com/jobs,Kaggle,Job Search & Career Sites,-1
+https://jobs.github.com,Jobs,Job Search & Career Sites,-1
+https://www.pinkvilla.com,Pinkvilla,Gossip & Tabloid,-1
+https://www.bollywoodhungama.com,Bollywoodhungama,Gossip & Tabloid,-1
+https://www.koimoi.com,Koimoi,Gossip & Tabloid,-1
+https://www.filmfare.com,Filmfare,Gossip & Tabloid,-1
+https://www.missmalini.com,Missmalini,Gossip & Tabloid,-1
+https://www.spotboye.com,Spotboye,Gossip & Tabloid,-1
+https://www.zoomtventertainment.com,Zoomtventertainment,Gossip & Tabloid,-1
+https://timesofindia.indiatimes.com/entertainment,Timesofindia,Gossip & Tabloid,-1
+https://www.indiatoday.in/movies,Indiatoday,Gossip & Tabloid,-1
+https://www.peepingmoon.com,Peepingmoon,Gossip & Tabloid,-1
+https://www.desimartini.com,Desimartini,Gossip & Tabloid,-1
+https://www.masala.com,Masala,Gossip & Tabloid,-1
+https://www.tellychakkar.com,Tellychakkar,Gossip & Tabloid,-1
+https://www.iwmbuzz.com,Iwmbuzz,Gossip & Tabloid,-1
